@@ -80,11 +80,6 @@ hash = "1f8298904b743d313fd3781f611ed4b1342e1ab55c9d5ac59f32fe8701257f92"
 metafile = true
 
 [[files]]
-file = "mods/corpse-x-curios-api-compat.pw.toml"
-hash = "133cc0275cb1d695d47c36ebaf355b9ca4dafe16e350222d6fc4f5b00a1cc5c1"
-metafile = true
-
-[[files]]
 file = "mods/corpse.pw.toml"
 hash = "71f9426beb1d700bb2fba97f25c82d509ecb1e01b2c80db71e342a04171b4942"
 metafile = true
