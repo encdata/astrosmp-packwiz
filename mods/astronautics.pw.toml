@@ -1,0 +1,13 @@
+﻿name = "Astronautics"
+filename = "astronautics-0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/TD1MS21Z/versions/yEGk45Ng/astronautics-0.5.jar"
+hash-format = "sha512"
+hash = "44cc47be472ab815f1c5305beb42f51d03ef880bc24ab7dcccc661c7c5cefca741a697112e3e03d8ac3b58f755a35be598efdbc91779142d22d36aad70eb325e"
+
+[update]
+[update.modrinth]
+mod-id = "TD1MS21Z"
+version = "yEGk45Ng"

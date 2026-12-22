@@ -1,0 +1,13 @@
+﻿name = "CC:DirectGPU"
+filename = "directgpu-1.0.26-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/y2LA8uQE/versions/UyfTetRK/directgpu-1.0.26-neoforge-1.21.1.jar"
+hash-format = "sha512"
+hash = "a7537ec889b63825f9f06a9bf3bc21fbf83d512721d091e40c880a375f54bb72e2da332d5be2918cfabaa9161b03ba05c5c5efe117dfe7211b04f15ec268869d"
+
+[update]
+[update.modrinth]
+mod-id = "y2LA8uQE"
+version = "UyfTetRK"
