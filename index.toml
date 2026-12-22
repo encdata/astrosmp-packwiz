@@ -105,6 +105,11 @@ hash = "3d605780271ddcf653f6f187bc5f21697645d834123b1bd016ec7a8b21be2568"
 metafile = true
 
 [[files]]
+file = "mods/create-aeroworks.pw.toml"
+hash = "210419599e24212d879f58d0b3bacb74dec6d64703f49f1c547440bf7705e942"
+metafile = true
+
+[[files]]
 file = "mods/create-big-cannons.pw.toml"
 hash = "3415c9f9ad8cf99ca8ef7778d1466a038cd26a2491801ba3f2d94314a7013963"
 metafile = true
@@ -137,6 +142,11 @@ metafile = true
 [[files]]
 file = "mods/create-jetpack.pw.toml"
 hash = "5824e1932ecc86856ecff5a5fc17e86c3006fe2c4668366a732adc96ae3833d9"
+metafile = true
+
+[[files]]
+file = "mods/create-offroad-narrow-roads.pw.toml"
+hash = "06688ebcb4d11f3dd8e3805e5207ac6e0a78bbafa880fb0f1ab76f251cf8bbd5"
 metafile = true
 
 [[files]]
