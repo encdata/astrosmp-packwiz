@@ -326,7 +326,7 @@ metafile = true
 
 [[files]]
 file = "mods/sable.pw.toml"
-hash = "a51c6ea2e6e0fc5006b4dd019a1ee499278d8005a209f52273cf8c953139d0d5"
+hash = "5cf3b38ebc08e940ac10d1a34ccd1f6a383b070ccb4e0bd4b029e58ebd9f3170"
 metafile = true
 
 [[files]]
