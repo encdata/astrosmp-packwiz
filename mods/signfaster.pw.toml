@@ -1,6 +1,6 @@
 name = "Signs Faster"
 filename = "Signs Faster (v1.0.0) - 1.21.1 (NeoForge).jar"
-side = "both"
+side = "client"
 
 [download]
 url = "https://cdn.modrinth.com/data/NqwetDY4/versions/jbTzhPX0/Signs%20Faster%20%28v1.0.0%29%20-%201.21.1%20%28NeoForge%29.jar"
