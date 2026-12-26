@@ -165,6 +165,21 @@ hash = "2fdf8c6811c76129f1e0ee5ad3dfffb9c35141c30f96eb233872f5389e6bf9f8"
 metafile = true
 
 [[files]]
+file = "mods/create-stuff-additions.pw.toml"
+hash = "2c28a5659c4087f347294560056d3cf81a92e0392d183316f8a0b5e058a8bde8"
+metafile = true
+
+[[files]]
+file = "mods/create-stuff-and-addition-tank-fix.pw.toml"
+hash = "892f1bcad13d7048f0d4c6d372937d76dbb26b438433684426f5be98b08b356b"
+metafile = true
+
+[[files]]
+file = "mods/create-stuff-n-additions-x-sable-aeronautics-compat.pw.toml"
+hash = "f14ab00e7678ba29914b0d1a45a9e200ced324886dc41f2a3f1001a7a80ae67d"
+metafile = true
+
+[[files]]
 file = "mods/create-tweaked-controllers.pw.toml"
 hash = "a70b80e74b9eaf45aca6dbe62f326d41eafce134e2c0c5799bb1651fa91a534a"
 metafile = true
@@ -180,8 +195,18 @@ hash = "de4a8dcb3e5a6a595e891126561dbbead801efead40458827ac55e67bef546b6"
 metafile = true
 
 [[files]]
+file = "mods/discord-chat-connect.pw.toml"
+hash = "78af0892f3dc5a92a1b2b037e2760ec2780d34fead00508dee00855720c39a91"
+metafile = true
+
+[[files]]
 file = "mods/emi.pw.toml"
 hash = "a6cffddec02a4de6c30300fc44c9c07a90c52f4f6e034a8998189eb8cffeef27"
+metafile = true
+
+[[files]]
+file = "mods/emojiful.pw.toml"
+hash = "c94b440c43ce1028a25972ba6c97161efc31a920284e949f35f07e9a00eb0893"
 metafile = true
 
 [[files]]
@@ -212,6 +237,16 @@ metafile = true
 [[files]]
 file = "mods/forgified-fabric-api.pw.toml"
 hash = "7aee456c477c961fa0e5793a2fa54769f4eb7b8b8af6b57472735c95ea296ef5"
+metafile = true
+
+[[files]]
+file = "mods/functional-storage-create-aero.pw.toml"
+hash = "a1a5c7a8d9c264dda2dd503bfc22c0f7a6d9804fb03a9327a14b22c35222a866"
+metafile = true
+
+[[files]]
+file = "mods/functional-storage.pw.toml"
+hash = "1faf48b7c3887b3b9ccae6999c9ebb36e9424009b8d3be5c4275aa7c0f139bcd"
 metafile = true
 
 [[files]]
@@ -355,11 +390,6 @@ hash = "6b4efbb1d3d7b88a5db25a05f7fb418255a54950b64ce07324fd45ef398ae4da"
 metafile = true
 
 [[files]]
-file = "mods/simple-discord-link-bot-forge-fabric-spigot.pw.toml"
-hash = "ef38aa1f696a166c79d3b76360f8dc2df3e38fee4eac05e7f4b947ee340e0a7d"
-metafile = true
-
-[[files]]
 file = "mods/sinytra-connector.pw.toml"
 hash = "080aa324ba1e50e897520c91dc8c4aac9d01b9220718141efa2776f3f4a73abb"
 metafile = true
@@ -392,6 +422,11 @@ metafile = true
 [[files]]
 file = "mods/teallib.pw.toml"
 hash = "af58e54d0e0b868427f4363954d61d8bd121706b007c69ccaf49e6ea783f64e3"
+metafile = true
+
+[[files]]
+file = "mods/titanium.pw.toml"
+hash = "5470216185196c191b399caccd0d2f6f3c49325b04500b170aa6cb75d639dd19"
 metafile = true
 
 [[files]]
