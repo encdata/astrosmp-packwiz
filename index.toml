@@ -45,6 +45,11 @@ hash = "a8cbfb98d866d0461704b385c3e7a2cb1e5921c762e22b5936c7c2e78150873e"
 metafile = true
 
 [[files]]
+file = "mods/blocks-bogies.pw.toml"
+hash = "07f30551060d5eb77a36ad9eb26131751d790d8e43378faf4143c6f53f0da245"
+metafile = true
+
+[[files]]
 file = "mods/cc-directgpu.pw.toml"
 hash = "8ad375839106b41c385c92c60ea58c1bde776a53be2d763dc315b76cced57423"
 metafile = true
@@ -132,6 +137,11 @@ metafile = true
 [[files]]
 file = "mods/create-diesel-generators.pw.toml"
 hash = "34e4dd9237343ee9fe477036cbfe95043ab323a1cd937ae6759532420911e17f"
+metafile = true
+
+[[files]]
+file = "mods/create-dreams-and-desires.pw.toml"
+hash = "c308b557b01b6e6cc25ee8d6a1a7c78bca2b71be3ae645e40d10cf25259fabcd"
 metafile = true
 
 [[files]]
@@ -305,8 +315,13 @@ hash = "f5c9bf49c60b85de80c52d8b92cf06b79831fcc839c3831c62ef4fbf5573386b"
 metafile = true
 
 [[files]]
+file = "mods/polymorph.pw.toml"
+hash = "d935e4ce118d15c88b10809df85e801f0e9577855f870f3c28e5a0bd5e7fecf6"
+metafile = true
+
+[[files]]
 file = "mods/power-grid.pw.toml"
-hash = "eb923c52c69779e364579c4e585f5a7d5cbbc9e5c053256ccb32bedf64525771"
+hash = "22cf5579fbc67af2ac84358af3c390c6235fabd6cd6cc3828021349b588f4bdb"
 metafile = true
 
 [[files]]
@@ -352,6 +367,16 @@ metafile = true
 [[files]]
 file = "mods/skin-layers-3d.pw.toml"
 hash = "f1d2b5e904d753ba540026db41beffcd35891d389cb4b41d8ea533a679568117"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-backpacks.pw.toml"
+hash = "db09b78d9159698100a35ab1f3f512cb9954f1bc1b387eea429ccbbf168a96e0"
+metafile = true
+
+[[files]]
+file = "mods/sophisticated-core.pw.toml"
+hash = "fef117077d5d4b9a907f3960773bd1129822d2f2fca1b3dfe63c3ca19670bd48"
 metafile = true
 
 [[files]]
