@@ -10,6 +10,11 @@ hash = "72f185424994cce08efc1aa75edb19c5dfd1bee60ebcc9607b7ab0a6e151209c"
 metafile = true
 
 [[files]]
+file = "mods/aeroclaims.pw.toml"
+hash = "78137effbcf3f8d93f64aa10f365a225b8439c0a0f49ea61cd99d4d6836aaeb1"
+metafile = true
+
+[[files]]
 file = "mods/aeronautics-camera-sync.pw.toml"
 hash = "eaef1867664e239546f32d1464ed3516278592e06aa9b4ba37a33ecc398dfae7"
 metafile = true
@@ -67,6 +72,16 @@ metafile = true
 [[files]]
 file = "mods/cccbridge.pw.toml"
 hash = "a5ff58855c659ce3305738b167b498e28d403a578bea85337eccdc2ccc5edaba"
+metafile = true
+
+[[files]]
+file = "mods/chat-heads.pw.toml"
+hash = "02ce77be896d0f8de0a4df1afc2d077bdf759c1410f699db3b6566ff48878fda"
+metafile = true
+
+[[files]]
+file = "mods/chatanimation.pw.toml"
+hash = "452225b42720ba432bda88e31ec4fc11bd8783ae078012a5dca8bb2946f43079"
 metafile = true
 
 [[files]]
@@ -165,6 +180,11 @@ hash = "2fdf8c6811c76129f1e0ee5ad3dfffb9c35141c30f96eb233872f5389e6bf9f8"
 metafile = true
 
 [[files]]
+file = "mods/create-steam-n-rails-1.21.1.pw.toml"
+hash = "80332cead695f1e3c27e99133a48709767d1106f836792bb2fc4d594b88f1a68"
+metafile = true
+
+[[files]]
 file = "mods/create-stuff-additions.pw.toml"
 hash = "2c28a5659c4087f347294560056d3cf81a92e0392d183316f8a0b5e058a8bde8"
 metafile = true
@@ -172,6 +192,11 @@ metafile = true
 [[files]]
 file = "mods/create-tweaked-controllers.pw.toml"
 hash = "a70b80e74b9eaf45aca6dbe62f326d41eafce134e2c0c5799bb1651fa91a534a"
+metafile = true
+
+[[files]]
+file = "mods/create-xaeros-map.pw.toml"
+hash = "34fc08837336e7f5b3e97b43fc0f8df9dfe4456f764bcae2c9736413d2454205"
 metafile = true
 
 [[files]]
@@ -187,6 +212,11 @@ metafile = true
 [[files]]
 file = "mods/discord-chat-connect.pw.toml"
 hash = "78af0892f3dc5a92a1b2b037e2760ec2780d34fead00508dee00855720c39a91"
+metafile = true
+
+[[files]]
+file = "mods/do-a-barrel-roll.pw.toml"
+hash = "fe88386ca7a7c34be094f10e3a012810cec23f21b580dbc1c908cf95a17bf6f8"
 metafile = true
 
 [[files]]
@@ -216,7 +246,7 @@ metafile = true
 
 [[files]]
 file = "mods/fast-ip-ping.pw.toml"
-hash = "a3d7deb2950c29305fb609a9075fd310c5ec7df49561c060f7c0809f028cef57"
+hash = "9566e1c53747143314059e371b9f5948070ea8b77634370a988da5992001be65"
 metafile = true
 
 [[files]]
@@ -285,8 +315,18 @@ hash = "2a889d3e4fd0b8066a945d2199867b5e6e8d65719ec42b85ac9428b7da736be4"
 metafile = true
 
 [[files]]
+file = "mods/lets-do-create-addon.pw.toml"
+hash = "aae75c85b9e677adb56f18cdb1dc528452704e348b4c2095813953eae1ec808e"
+metafile = true
+
+[[files]]
 file = "mods/lets-do-vinery.pw.toml"
 hash = "5f3f6cae818a4315897fc9baf02b087e1ed23332f5f9cc23e29229139ceb586a"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "3007a93d57ed086b0b9edb4e486afd00f35113cb06fda44fea6724afc6074b8c"
 metafile = true
 
 [[files]]
@@ -315,8 +355,23 @@ hash = "a62caa3aea1b80ada2703bd8f1fd2a6ac0019e46c900e464ec3e18d21fc5f8d9"
 metafile = true
 
 [[files]]
+file = "mods/mru.pw.toml"
+hash = "5b59dd511756564cee232aeed37684650f7a86bbf84e6c3ac0002e57e1f8212d"
+metafile = true
+
+[[files]]
 file = "mods/naturalist.pw.toml"
 hash = "af21edcce20eeee978d8018c6f50f8fc455a63375642350cab979eac76b4b628"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "5da18814472be5dc93a21886983646da3a7236413800075ac75229be82d114fa"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-restrictions.pw.toml"
+hash = "1b6992bbce7bb400e5cc57769879c86271db2933a578afd9ea3d9f177a35a920"
 metafile = true
 
 [[files]]
@@ -327,6 +382,21 @@ metafile = true
 [[files]]
 file = "mods/nyfs-spiders.pw.toml"
 hash = "2c2e69826cb7acd83b5d3b51fe666293cfec89589118f93b3f9f87bdbd3398c0"
+metafile = true
+
+[[files]]
+file = "mods/opac-essentials.pw.toml"
+hash = "d97b318c782b9a32990f9c6e3e8ba6e3e888eebadb61427c92d2a2604433cf08"
+metafile = true
+
+[[files]]
+file = "mods/open-parties-and-claims.pw.toml"
+hash = "a4aeeafd790acf92d91b48c7c3518b6c76100ecebc1e23e8be6dc051a3a29c32"
+metafile = true
+
+[[files]]
+file = "mods/overflowing-bars.pw.toml"
+hash = "cb40fc0e1e0a3338d57b34a5ba2612ae9a9f0e32619695c4da637a98b4e52cf3"
 metafile = true
 
 [[files]]
@@ -361,7 +431,7 @@ metafile = true
 
 [[files]]
 file = "mods/rightclickharvest.pw.toml"
-hash = "d33a9e88509b57f28a5b8fdca44bb691532c64a3b0c14d90fff60fe7d0c0887f"
+hash = "ab9fa0420ffe992478359b25d95b2ecf92a87d63b1e12c948132652d4c1ea027"
 metafile = true
 
 [[files]]
@@ -380,6 +450,11 @@ hash = "6b4efbb1d3d7b88a5db25a05f7fb418255a54950b64ce07324fd45ef398ae4da"
 metafile = true
 
 [[files]]
+file = "mods/simple-voice-chat.pw.toml"
+hash = "0072e26c15b5e885df169cfe7ae8268cf73d47da68b59de05c55fb1e1062e51a"
+metafile = true
+
+[[files]]
 file = "mods/sinytra-connector.pw.toml"
 hash = "080aa324ba1e50e897520c91dc8c4aac9d01b9220718141efa2776f3f4a73abb"
 metafile = true
@@ -387,6 +462,11 @@ metafile = true
 [[files]]
 file = "mods/skin-layers-3d.pw.toml"
 hash = "f1d2b5e904d753ba540026db41beffcd35891d389cb4b41d8ea533a679568117"
+metafile = true
+
+[[files]]
+file = "mods/snow.pw.toml"
+hash = "c562504393c76b30ec66b3d66e04bf6af49b16cc271e7456dc871ee2e33edfd7"
 metafile = true
 
 [[files]]
@@ -437,4 +517,29 @@ metafile = true
 [[files]]
 file = "mods/visual-workbench.pw.toml"
 hash = "abff4870996b0fefe627ab2141ba3941fff968899d3a28baa7188b632dc5d6ea"
+metafile = true
+
+[[files]]
+file = "mods/xaero-head-tracker.pw.toml"
+hash = "969a83d68c909abce4e1012d894d18ec1e0e86256e0453e949e73cbe43d960e8"
+metafile = true
+
+[[files]]
+file = "mods/xaeroplus.pw.toml"
+hash = "45264880caf849478bf47a035ebcf5f498b8970899f9b09ecc3778ca7403669b"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "e97cb865d7a8c8310905d9140899fa55ea23c3fff2e23a17255ce2c162322ad7"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "3a8e91aecdb602039ba1f7445bbf6b64cc5a46344339a3ffaf3b2e3eb2f5bcbc"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
 metafile = true
