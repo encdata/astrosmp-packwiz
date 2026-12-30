@@ -36,7 +36,7 @@ metafile = true
 
 [[files]]
 file = "mods/astronautics.pw.toml"
-hash = "7281d07e43d5b658fb74e6f33241c1aff6c9b26f21599ad32dc2007d14d0d462"
+hash = "0f2457f7c3e869cba4fb0ca251ab89c5cb5612523a67c6abc55cea2ea90cb456"
 metafile = true
 
 [[files]]
@@ -215,6 +215,11 @@ hash = "78af0892f3dc5a92a1b2b037e2760ec2780d34fead00508dee00855720c39a91"
 metafile = true
 
 [[files]]
+file = "mods/distanthorizons.pw.toml"
+hash = "3491403454c1f58ccb5473420e2dbfa1064d6ff993ca8d36e69364feb4e5b7a6"
+metafile = true
+
+[[files]]
 file = "mods/do-a-barrel-roll.pw.toml"
 hash = "fe88386ca7a7c34be094f10e3a012810cec23f21b580dbc1c908cf95a17bf6f8"
 metafile = true
@@ -322,6 +327,11 @@ metafile = true
 [[files]]
 file = "mods/lets-do-vinery.pw.toml"
 hash = "5f3f6cae818a4315897fc9baf02b087e1ed23332f5f9cc23e29229139ceb586a"
+metafile = true
+
+[[files]]
+file = "mods/loconautics.pw.toml"
+hash = "113b53a939d630325f12958db4bf45e8bb15b04b508a585ec51e60a34f3ff195"
 metafile = true
 
 [[files]]
